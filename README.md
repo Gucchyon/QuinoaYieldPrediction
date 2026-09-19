@@ -140,10 +140,15 @@ The analysis reveals:
 If you use this code, please cite:
 
 ```
-Sesay et al. (2026). [Title of the paper]. [Journal name].
+Sayo Sesay, Tomoaki Yamaguchi, Sayako Kushino, Yasuharu Yoshikawa, Shunsuke Adachi, Keisuke Katsura,
+Plant-level yield prediction of quinoa in field plots across growth stages using UAV-derived 3D structural and spectral features with machine learning,
+Smart Agricultural Technology,
+Volume 13,
+2026,
+101940,
+ISSN 2772-3755,
+https://doi.org/10.1016/j.atech.2026.101940.
 ```
-
-*Note: Full citation details will be updated upon publication.*
 
 ## License
 
